@@ -84,7 +84,7 @@ button:focus-visible{outline:3px solid var(--taxi);outline-offset:3px}
 <dt>Вес</dt><dd id="wt">~170 КБ вместо 500 МБ</dd>
 <dt>Графон</dt><dd>3D, ультра, по меркам 2001 года</dd>
 <dt>Розыск</dt><dd>6 звёзд, как у отеля</dd>
-<dt>Цель</dt><dd>набомбить $10 000</dd>
+<dt>Цель</dt><dd>набомбить $2 000</dd>
 </dl>
 <button id="play" type="button">ИГРАТЬ</button>
 <p class="hint" id="hint"></p>
@@ -2262,7 +2262,7 @@ function update(dt) {
   carHits();
   if (live) {
     updateCash(); updatePickups(dt); updateMission(dt); updateWanted(dt);
-    if (!game.won && money >= 10000) { game.won = true; bigMsg('НАКОПИЛ $10 000', 'Теперь купи нормальный комп и не проси ААА за полчаса', 4.5); sfx.win(); }
+    if (!game.won && money >= 2000) { game.won = true; bigMsg('НАКОПИЛ $2 000', 'Теперь купи нормальный комп и не проси ААА за полчаса', 4.5); sfx.win(); }
   }
   manage(dt);
   updateFx(dt);
